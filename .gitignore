@@ -1,0 +1,6 @@
+
+__pycache__
+data/
+docs/
+validate_barnes_hut.py
+output/
